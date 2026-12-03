@@ -6,7 +6,7 @@ down:          ## Delete the cluster
 login:         ## Print admin password and port-forward the UI
 	./scripts/argocd-login.sh
 validate:      ## Build every kustomization to catch YAML mistakes before Argo CD does
-	@for d in manifests/hello/overlays/dev manifests/hello/overlays/prod; do echo "== $$d"; kustomize build $$d >/dev/null && echo ok; done
+	./scripts/validate.sh
 broken-branch: ## Create the broken/troubleshooting-lab branch locally
 	./scripts/create-broken-branch.sh
 help:

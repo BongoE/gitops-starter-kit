@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Remind about DECISIONS.md on exercise edit",
+      "trigger": "PostFileSave",
+      "description": "When an exercise or lab file is saved, prompts the user to consider whether the change warrants a new entry in docs/DECISIONS.md — encoding the habit of documenting architectural thinking.",
+      "matcher": "exercises/.*\\.md$|labs/.*\\.md$",
+      "action": {
+        "type": "agent",
+        "prompt": "An exercise or lab file was just saved. Before finishing your response, check whether the change introduces a new decision, trade-off, or design choice that is not already documented in docs/DECISIONS.md. If it does, remind the user to add an entry and suggest the exact wording they could use. Keep the reminder to two sentences maximum — do not interrupt the flow of the work."
+      }
+    }
+  ]
+}
