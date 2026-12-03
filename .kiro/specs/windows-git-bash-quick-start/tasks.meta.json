@@ -1,0 +1,124 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Create scripts/validate.sh — Shell script alternative to `make validate`": [
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796230568594
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796230581713
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796230895845
+      }
+    ],
+    "3. Update Makefile validate target": [
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796230569796
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796230906100
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796327989982
+      }
+    ],
+    "5. Update README.md quick start section": [
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796230570826
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796328116194
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796328155394
+      }
+    ],
+    "7. Restructure docs/PREREQUISITES.md": [
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796230571531
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796328158705
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796328183189
+      }
+    ],
+    "9. Refactor .kiro/hooks/validate-manifests-on-save.json — Remove Python dependency": [
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796230572389
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796328186599
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796328687091
+      }
+    ],
+    "11. Checkpoint — Ensure all changes work together": [
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796230573057
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796328690473
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796329017676
+      }
+    ],
+    "14. Final checkpoint — All documentation and code complete": [
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796230574929
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796329020528
+      },
+      {
+        "executionId": "b1e9ae9c-14e7-41cc-8d89-57df405713b8",
+        "chatSessionId": "sess_0accbeaf-8e47-4544-8734-eda00eee97d4",
+        "timestamp": 1796329209931
+      }
+    ]
+  }
+}

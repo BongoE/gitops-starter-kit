@@ -13,15 +13,29 @@ Built by [Endah Bongo-Awah](https://www.linkedin.com/in/endah-bongo-awah) (Cloud
 ```bash
 git clone https://github.com/BongoE/gitops-starter-kit.git
 cd gitops-starter-kit
-make up        # kind cluster + Argo CD + root Application
-make login     # prints the admin password, port-forwards the UI to https://localhost:8080
+
+# Start the cluster and Argo CD (choose one)
+make up
+# OR
+./scripts/setup.sh
+
+# Log in to the Argo CD UI (choose one)
+make login
+# OR
+./scripts/argocd-login.sh
 ```
+
 Then open http://localhost:30080 to see the sample app, and start with `exercises/01-first-sync.md`.
+
+**Other commands** (both paths work equally — use `make` or `./scripts/`):
+- Tear down: `make down` OR `./scripts/teardown.sh`
+- Validate manifests: `make validate` OR `./scripts/validate.sh`
+- Create the broken branch for exercise 04: `make broken-branch` OR `./scripts/create-broken-branch.sh`
 
 Wondering why you need that `make login` step at all, and what changes in a real company? See [docs/ACCESSING-ARGOCD-UI.md](docs/ACCESSING-ARGOCD-UI.md).
 
 Prerequisites (Docker, kind, kubectl, kustomize): see [docs/PREREQUISITES.md](docs/PREREQUISITES.md).
-Tear everything down with `make down`. Your laptop is untouched apart from one Docker container.
+Your laptop is untouched apart from one Docker container.
 
 ## What is in here
 

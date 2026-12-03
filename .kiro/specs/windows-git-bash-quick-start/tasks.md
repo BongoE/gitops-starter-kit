@@ -6,7 +6,7 @@ Implement a friction-free Windows Git Bash experience for the gitops-starter-kit
 
 ## Tasks
 
-- [ ] 1. Create scripts/validate.sh — Shell script alternative to `make validate`
+- [x] 1. Create scripts/validate.sh — Shell script alternative to `make validate`
   - Write bash script that validates manifests without make
   - Run `kustomize build` on both overlays (dev and prod)
   - Determine repo root using git rev-parse with fallback to relative paths
@@ -24,7 +24,7 @@ Implement a friction-free Windows Git Bash experience for the gitops-starter-kit
   - Verify output format matches Makefile validate output
   - _Requirements: 1.3, 1.4_
 
-- [ ] 3. Update Makefile validate target
+- [x] 3. Update Makefile validate target
   - Refactor `make validate` to call `./scripts/validate.sh`
   - Keep all other targets unchanged
   - Verify backward compatibility — all Makefile targets still work
@@ -37,7 +37,7 @@ Implement a friction-free Windows Git Bash experience for the gitops-starter-kit
   - Verify all other Makefile targets still work (`make up`, `make down`, `make login`, `make broken-branch`)
   - _Requirements: 5.1, 5.2, 5.3, 5.4_
 
-- [ ] 5. Update README.md quick start section
+- [x] 5. Update README.md quick start section
   - Add dual paths showing both `make` and script alternatives
   - Format: `make up  OR  ./scripts/setup.sh` for each target
   - Show all five targets: up, down, login, validate, broken-branch
@@ -52,7 +52,7 @@ Implement a friction-free Windows Git Bash experience for the gitops-starter-kit
   - Verify existing user sees familiar `make` path
   - _Requirements: 2.1, 2.2, 2.3_
 
-- [ ] 7. Restructure docs/PREREQUISITES.md
+- [x] 7. Restructure docs/PREREQUISITES.md
   - Add clear section headers: "## Windows: Git Bash (Primary)", "## Windows: WSL2 (Optional)", "## macOS", "## Linux"
   - Under Windows: Git Bash section:
     - Install Git for Windows (includes Git Bash)
@@ -76,7 +76,7 @@ Implement a friction-free Windows Git Bash experience for the gitops-starter-kit
   - Have a Windows user (or simulate) follow Git Bash path without confusion
   - _Requirements: 3.1, 3.2, 3.3, 3.4_
 
-- [ ] 9. Refactor .kiro/hooks/validate-manifests-on-save.json — Remove Python dependency
+- [x] 9. Refactor .kiro/hooks/validate-manifests-on-save.json — Remove Python dependency
   - Replace Python JSON parsing with jq (or bash fallback)
   - Current line uses python3 for JSON parsing
   - New approach: Use jq with sed fallback for robust cross-platform support
@@ -94,7 +94,7 @@ Implement a friction-free Windows Git Bash experience for the gitops-starter-kit
   - Verify error output is clear when overlay fails to build
   - _Requirements: 4.1, 4.2, 4.3, 4.4_
 
-- [ ] 11. Checkpoint — Ensure all changes work together
+- [x] 11. Checkpoint — Ensure all changes work together
   - Run `make validate` → succeeds with identical output to script
   - Run `./scripts/validate.sh` → succeeds
   - Save a manifest file → verify hook triggers without errors
@@ -119,7 +119,7 @@ Implement a friction-free Windows Git Bash experience for the gitops-starter-kit
   - Verify no new dependencies introduced (except optional jq for hook)
   - _Requirements: 5.1, 5.2, 5.3, 5.4_
 
-- [ ] 14. Final checkpoint — All documentation and code complete
+- [x] 14. Final checkpoint — All documentation and code complete
   - All files updated: scripts/validate.sh, README.md, PREREQUISITES.md, Makefile, hook
   - All tests passing
   - No breaking changes
